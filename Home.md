@@ -1,7 +1,7 @@
 # General concepts
 
 * [Etymology](https://github.com/cybersettler/websemble/wiki/Etymology)
-* Use case
+* [Use case](https://github.com/cybersettler/websemble/wiki/Use-case)
 * Software architecture
 * Web components
 
