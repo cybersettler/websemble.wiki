@@ -2,7 +2,7 @@
 
 * [Etymology](https://github.com/cybersettler/websemble/wiki/Etymology)
 * [Use case](https://github.com/cybersettler/websemble/wiki/Use-case)
-* Software architecture
+* [Architecture](https://github.com/cybersettler/websemble/wiki/Architecture)
 * Web components
 
 # Getting started
