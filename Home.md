@@ -2,6 +2,7 @@
 
 * Etymology
 * Use case
+* Software architecture
 * Web components
 
 # Getting started
