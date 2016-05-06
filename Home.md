@@ -11,4 +11,7 @@
 * Application Bootstrap
 * Using the Yeoman generator
 
+# Documentation
+* API Reference
+
 # Best Practices
