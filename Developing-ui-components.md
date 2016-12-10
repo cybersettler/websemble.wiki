@@ -14,6 +14,8 @@ component
 
 The difference between having a component as a dependency and having it as part of the project main source is the place where the component folder is located. If the component is a dependency, then the component folder would be located at the root of the component project repository, otherwise, if it's part of the main application, then it would be located inside src/main folder.
 
+## Component as dependency
+
 Let's focus now on a component defined as a dependency taking the uiButton as an example, you can take a look at the source code here: [uiButton at Github](https://github.com/cybersettler/uiButton). The file structure of this project is as follows:
 
 ```
