@@ -49,4 +49,14 @@ The resources folder may contain additional styling data under a folder that mat
 
 The npm folder holds a package.json for npm dependencies that will be installed in the application at build time.
 
-At the root we have a bower.json file with component metadata.
+At the root we have a bower.json file with component metadata. In our Websemble application's bower.json file, we state the uiButton dependecy like so:
+
+```[json]
+// ...
+
+"dependencies": {
+    "uiButton": "cybersettler/uiButton"
+  }
+
+//...
+```
