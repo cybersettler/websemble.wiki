@@ -11,6 +11,14 @@ The other is to dispatch a _refresh_ event in the view. This will broadcast a _r
 
 ```javascript
 // In the view controller
+this.refresh();
+```
+Which is the same as:
+
+```
+// In the view controller
 var refreshEvent = new Event('refresh');
 view.dispatchEvent(refreshEvent);
 ```
+
+A view refresh could also be triggered from the Application component dispatching a refresh event as above.
