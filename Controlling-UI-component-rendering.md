@@ -15,7 +15,7 @@ this.refresh();
 ```
 Which is the same as:
 
-```
+```javascript
 // In the view controller
 var refreshEvent = new Event('refresh');
 view.dispatchEvent(refreshEvent);
