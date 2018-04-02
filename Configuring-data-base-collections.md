@@ -14,6 +14,6 @@ module.exports = {
   }
 };
 ```
-The schema.json file would be located in backend/persistence/catalogue/contacts folder, which should follow the [JSON Schema specification](http://json-schema.org/).
+The schema.json file would be located in backend/persistence/catalog/contacts folder, which should follow the [JSON Schema specification](http://json-schema.org/).
 
 Supported attributes for the configuration include [NeDB options object](https://github.com/louischatriot/nedb#creatingloading-a-database). 
